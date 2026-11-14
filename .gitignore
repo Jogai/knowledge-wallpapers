@@ -1,0 +1,13 @@
+*.jxl
+*.jpg
+
+### Python ###
+*.py
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dependency directories
+node_modules/
+jspm_packages/
