@@ -1,0 +1,27 @@
+{
+ "names": {
+  "CD": "DR Congo",
+  "CG": "Republic of the Congo",
+  "CI": "Côte d'Ivoire",
+  "TR": "Türkiye",
+  "CZ": "Czechia",
+  "MK": "North Macedonia",
+  "VA": "Vatican City",
+  "PS": "Palestine",
+  "FM": "Micronesia",
+  "ST": "São Tomé and Príncipe"
+ },
+ "capitals": {
+  "ZA": "Pretoria · Cape Town · Bloemfontein",
+  "BO": "Sucre (seat of government: La Paz)",
+  "NL": "Amsterdam (government: The Hague)",
+  "NR": "No official capital (Yaren)",
+  "PS": "Ramallah (administrative)",
+  "MY": "Kuala Lumpur",
+  "LK": "Sri Jayawardenepura Kotte (Colombo)",
+  "CI": "Yamoussoukro (Abidjan is the largest city)",
+  "IL": "Jerusalem (disputed)",
+  "BJ": "Porto-Novo (Cotonou is the largest city)",
+  "TZ": "Dodoma (Dar es Salaam is the largest city)"
+ }
+}

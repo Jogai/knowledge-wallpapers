@@ -1,0 +1,3950 @@
+[
+ {
+  "kind": "grid",
+  "category": "Phonetic alphabet",
+  "title": "A to I",
+  "items": [
+   [
+    "A",
+    "Alfa"
+   ],
+   [
+    "B",
+    "Bravo"
+   ],
+   [
+    "C",
+    "Charlie"
+   ],
+   [
+    "D",
+    "Delta"
+   ],
+   [
+    "E",
+    "Echo"
+   ],
+   [
+    "F",
+    "Foxtrot"
+   ],
+   [
+    "G",
+    "Golf"
+   ],
+   [
+    "H",
+    "Hotel"
+   ],
+   [
+    "I",
+    "India"
+   ]
+  ],
+  "cols": 5,
+  "sub": "The NATO (North Atlantic Treaty Organization) / ICAO (International Civil Aviation Organization) spelling alphabet.",
+  "big": 130
+ },
+ {
+  "kind": "grid",
+  "category": "Phonetic alphabet",
+  "title": "J to R",
+  "items": [
+   [
+    "J",
+    "Juliett"
+   ],
+   [
+    "K",
+    "Kilo"
+   ],
+   [
+    "L",
+    "Lima"
+   ],
+   [
+    "M",
+    "Mike"
+   ],
+   [
+    "N",
+    "November"
+   ],
+   [
+    "O",
+    "Oscar"
+   ],
+   [
+    "P",
+    "Papa"
+   ],
+   [
+    "Q",
+    "Quebec"
+   ],
+   [
+    "R",
+    "Romeo"
+   ]
+  ],
+  "cols": 5,
+  "sub": "The NATO (North Atlantic Treaty Organization) / ICAO (International Civil Aviation Organization) spelling alphabet.",
+  "big": 130
+ },
+ {
+  "kind": "grid",
+  "category": "Phonetic alphabet",
+  "title": "S to Z",
+  "items": [
+   [
+    "S",
+    "Sierra"
+   ],
+   [
+    "T",
+    "Tango"
+   ],
+   [
+    "U",
+    "Uniform"
+   ],
+   [
+    "V",
+    "Victor"
+   ],
+   [
+    "W",
+    "Whiskey"
+   ],
+   [
+    "X",
+    "X-ray"
+   ],
+   [
+    "Y",
+    "Yankee"
+   ],
+   [
+    "Z",
+    "Zulu"
+   ]
+  ],
+  "cols": 4,
+  "sub": "The NATO (North Atlantic Treaty Organization) / ICAO (International Civil Aviation Organization) spelling alphabet.",
+  "big": 130
+ },
+ {
+  "kind": "grid",
+  "category": "Phonetic alphabet",
+  "title": "Numbers on the radio",
+  "items": [
+   [
+    "0",
+    "zero"
+   ],
+   [
+    "1",
+    "wun"
+   ],
+   [
+    "2",
+    "too"
+   ],
+   [
+    "3",
+    "TREE"
+   ],
+   [
+    "4",
+    "fow-er"
+   ],
+   [
+    "5",
+    "FIFE"
+   ],
+   [
+    "6",
+    "six"
+   ],
+   [
+    "7",
+    "seven"
+   ],
+   [
+    "8",
+    "ait"
+   ],
+   [
+    "9",
+    "NINER"
+   ]
+  ],
+  "cols": 5,
+  "sub": "Say digits one at a time: 150 = \"one five zero\". Three, five and nine are changed so they can't be misheard.",
+  "big": 120,
+  "note": "\"Niner\" stops nine being confused with the German \"nein\"."
+ },
+ {
+  "kind": "list",
+  "category": "Phonetic alphabet",
+  "title": "Radio words",
+  "items": [
+   [
+    "Roger",
+    "Message received."
+   ],
+   [
+    "Wilco",
+    "Will comply."
+   ],
+   [
+    "Affirmative / Negative",
+    "Yes / no."
+   ],
+   [
+    "Say again",
+    "Please repeat. Never \"repeat\", which means \"fire again\" in artillery."
+   ],
+   [
+    "Over",
+    "My turn is done, your turn."
+   ],
+   [
+    "Out",
+    "Conversation finished. \"Over and out\" is a film mistake."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Phonetic alphabet",
+  "title": "Emergency calls",
+  "items": [
+   [
+    "Mayday  ×3",
+    "Life-threatening emergency. From the French \"m'aider\" (help me)."
+   ],
+   [
+    "Pan-pan  ×3",
+    "Urgent, but no immediate danger to life."
+   ],
+   [
+    "Zulu time",
+    "UTC (Coordinated Universal Time), used by pilots and the military worldwide."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Geography",
+  "title": "The 7 continents",
+  "items": [
+   [
+    "1  Asia",
+    "~44.6 million km². Largest and most populous."
+   ],
+   [
+    "2  Africa",
+    "~30.4 million km². 54 countries."
+   ],
+   [
+    "3  North America",
+    "~24.7 million km²."
+   ],
+   [
+    "4  South America",
+    "~17.8 million km²."
+   ],
+   [
+    "5  Antarctica",
+    "~14.2 million km². No permanent residents."
+   ],
+   [
+    "6  Europe",
+    "~10.2 million km²."
+   ],
+   [
+    "7  Australia / Oceania",
+    "~8.5 million km². Smallest."
+   ]
+  ],
+  "sub": "Largest to smallest by area.",
+  "cols": 2
+ },
+ {
+  "kind": "list",
+  "category": "Geography",
+  "title": "The 5 oceans",
+  "items": [
+   [
+    "1  Pacific",
+    "Bigger than all the land on Earth combined; holds the deepest point."
+   ],
+   [
+    "2  Atlantic",
+    "Separates the Americas from Europe and Africa; still widening a few cm a year."
+   ],
+   [
+    "3  Indian",
+    "The warmest ocean."
+   ],
+   [
+    "4  Southern",
+    "Circles Antarctica."
+   ],
+   [
+    "5  Arctic",
+    "Smallest and shallowest; much of it frozen."
+   ]
+  ],
+  "sub": "Largest to smallest. Oceans cover about 71% of Earth's surface."
+ },
+ {
+  "kind": "list",
+  "category": "Geography",
+  "title": "Highest, deepest, longest",
+  "items": [
+   [
+    "Highest mountain",
+    "Everest (Nepal / China): 8,849 m."
+   ],
+   [
+    "Deepest ocean point",
+    "Challenger Deep, Mariana Trench: ~10,900 m."
+   ],
+   [
+    "Longest river",
+    "Nile: ~6,650 km (the Amazon is a close rival)."
+   ],
+   [
+    "Biggest river by volume",
+    "Amazon: ~20% of all river water reaching the sea."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Geography",
+  "title": "Biggest and smallest",
+  "items": [
+   [
+    "Largest country",
+    "Russia: ~17.1 million km²."
+   ],
+   [
+    "Smallest country",
+    "Vatican City: 0.44 km²."
+   ],
+   [
+    "Most populous",
+    "India, then China: ~1.4 billion each."
+   ],
+   [
+    "Lowest land",
+    "Dead Sea shore: ~430 m below sea level."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Geography",
+  "title": "Deserts and lakes",
+  "items": [
+   [
+    "Largest hot desert",
+    "Sahara: ~9 million km²."
+   ],
+   [
+    "Largest desert overall",
+    "Antarctica. A desert means very little rain or snow, not heat."
+   ],
+   [
+    "Largest lake",
+    "Caspian Sea: ~371,000 km²."
+   ],
+   [
+    "Deepest lake",
+    "Baikal, Russia: ~1,640 m; ~20% of Earth's unfrozen fresh water."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Geography",
+  "title": "Latitude and longitude",
+  "items": [
+   [
+    "Latitude",
+    "How far north or south: 0° at the Equator, 90° at the poles. One degree ≈ 111 km."
+   ],
+   [
+    "Longitude",
+    "How far east or west: 0° is the Prime Meridian through Greenwich, London."
+   ],
+   [
+    "Earth's size",
+    "Circumference ≈ 40,000 km. Slightly fatter at the Equator."
+   ],
+   [
+    "Time zones",
+    "Earth turns 15° an hour, so every 15° of longitude ≈ 1 hour of time."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Geography",
+  "title": "Special lines on the map",
+  "items": [
+   [
+    "Equator  0°",
+    "Splits north from south."
+   ],
+   [
+    "Tropics  23.4° N and S",
+    "Cancer (north) and Capricorn (south). The sun can be directly overhead only between them."
+   ],
+   [
+    "Polar circles  66.6°",
+    "Arctic and Antarctic. Beyond them: at least one day of 24-hour daylight and one of darkness each year."
+   ],
+   [
+    "International Date Line  ~180°",
+    "Cross it going west and you skip a day."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Geography",
+  "title": "Time zones",
+  "items": [
+   [
+    "UTC",
+    "Coordinated Universal Time: the world's reference clock (\"Zulu\")."
+   ],
+   [
+    "Germany",
+    "UTC+1 in winter (CET, Central European Time), UTC+2 in summer."
+   ],
+   [
+    "United Kingdom",
+    "UTC+0 in winter (GMT, Greenwich Mean Time), UTC+1 in summer (BST)."
+   ],
+   [
+    "China",
+    "One time zone for the whole country, despite spanning ~5 geographical ones."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Geography",
+  "title": "Compass points",
+  "draw": "compass"
+ },
+ {
+  "kind": "list",
+  "category": "Geography",
+  "title": "Tectonic plates",
+  "items": [
+   [
+    "Plates",
+    "Earth's crust is broken into ~15 major plates that move a few cm a year: about as fast as fingernails grow."
+   ],
+   [
+    "Ring of Fire",
+    "A horseshoe of volcanoes and earthquakes around the Pacific; ~75% of active volcanoes."
+   ],
+   [
+    "Pangaea",
+    "Around 300–200 million years ago all continents were joined in one supercontinent."
+   ],
+   [
+    "Mountains",
+    "The Himalayas formed when India crashed into Asia; they still rise a few mm a year."
+   ]
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "Geography",
+  "title": "Capitals that catch people out",
+  "headers": [
+   "Country",
+   "Capital",
+   "Not"
+  ],
+  "rows": [
+   [
+    "Australia",
+    "Canberra",
+    "Sydney"
+   ],
+   [
+    "Canada",
+    "Ottawa",
+    "Toronto"
+   ],
+   [
+    "Turkey",
+    "Ankara",
+    "Istanbul"
+   ],
+   [
+    "Brazil",
+    "Brasília",
+    "Rio de Janeiro"
+   ],
+   [
+    "Switzerland",
+    "Bern",
+    "Zurich or Geneva"
+   ],
+   [
+    "Nigeria",
+    "Abuja",
+    "Lagos"
+   ],
+   [
+    "Morocco",
+    "Rabat",
+    "Casablanca"
+   ],
+   [
+    "New Zealand",
+    "Wellington",
+    "Auckland"
+   ]
+  ],
+  "colw": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Geography",
+  "title": "Most spoken languages",
+  "items": [
+   [
+    "1  English",
+    "~1.5 billion speakers, most as a second language."
+   ],
+   [
+    "2  Mandarin Chinese",
+    "~1.1 billion; the most native speakers."
+   ],
+   [
+    "3  Hindi",
+    "~600 million."
+   ],
+   [
+    "4  Spanish",
+    "~560 million; second for native speakers."
+   ],
+   [
+    "5  Arabic",
+    "~400 million (many varieties)."
+   ],
+   [
+    "6  French",
+    "~310 million, spread over five continents."
+   ]
+  ],
+  "sub": "Total speakers, native plus second-language (approximate)."
+ },
+ {
+  "kind": "custom",
+  "category": "Weather & atmosphere",
+  "title": "What air is made of",
+  "draw": "air"
+ },
+ {
+  "kind": "custom",
+  "category": "Weather & atmosphere",
+  "title": "Layers of the atmosphere",
+  "sub": "Half of all air by mass sits below ~5.5 km. Space officially starts at the Kármán line, 100 km up.",
+  "draw": "layers"
+ },
+ {
+  "kind": "list",
+  "category": "Weather & atmosphere",
+  "title": "Air pressure",
+  "items": [
+   [
+    "1013 hPa",
+    "Average sea-level pressure (hectopascals, the same as millibars)."
+   ],
+   [
+    "High pressure",
+    "Sinking air: usually settled, dry, clear skies."
+   ],
+   [
+    "Low pressure",
+    "Rising air: clouds, wind and rain."
+   ],
+   [
+    "Wind direction",
+    "Wind blows from high to low pressure. Tightly packed isobars on a map = strong wind."
+   ],
+   [
+    "Coriolis effect",
+    "Earth's spin makes winds circle anticlockwise round a low in the north, clockwise in the south."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Weather & atmosphere",
+  "title": "Cloud types",
+  "sub": "Prefixes: cirro- = high, alto- = middle, nimbo- / -nimbus = rain-bearing, cumulo- = heaped, strato- = layered.",
+  "draw": "clouds"
+ },
+ {
+  "kind": "list",
+  "category": "Weather & atmosphere",
+  "title": "Weather fronts",
+  "items": [
+   [
+    "Cold front",
+    "Cold air pushes under warm air: a short, sharp band of heavy rain or storms, then clearer, cooler, gusty weather."
+   ],
+   [
+    "Warm front",
+    "Warm air rides up over cold air: lowering cloud and long, steady rain, then milder and muggy."
+   ],
+   [
+    "Occluded front",
+    "A cold front catches up with a warm front, lifting the warm air off the ground: mixed rain."
+   ]
+  ],
+  "sub": "A front is the boundary between two masses of air with different temperatures."
+ },
+ {
+  "kind": "list",
+  "category": "Weather & atmosphere",
+  "title": "Storms and humidity",
+  "items": [
+   [
+    "Lightning distance",
+    "Count seconds between flash and thunder, divide by 3 for km (by 5 for miles). Under ~30 s: go indoors."
+   ],
+   [
+    "Dew point",
+    "The temperature at which air becomes saturated. Above ~18 °C feels sticky; close to air temperature means fog or rain."
+   ],
+   [
+    "Wind chill",
+    "Wind strips heat from skin, so it feels colder than the thermometer says."
+   ],
+   [
+    "Humidity",
+    "Humid heat feels hotter because sweat evaporates more slowly."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Weather & atmosphere",
+  "title": "Light and colour in the sky",
+  "sub": "White sunlight is a mix of all colours. Raindrops split it into a rainbow.",
+  "draw": "spectrum"
+ },
+ {
+  "kind": "table",
+  "category": "Weather & atmosphere",
+  "title": "Beaufort wind scale",
+  "headers": [
+   "Force",
+   "Name",
+   "Speed",
+   "What you see"
+  ],
+  "rows": [
+   [
+    "0",
+    "Calm",
+    "< 1 km/h",
+    "Smoke rises straight up"
+   ],
+   [
+    "2",
+    "Light breeze",
+    "6–11 km/h",
+    "Leaves rustle; you feel wind on your face"
+   ],
+   [
+    "4",
+    "Moderate breeze",
+    "20–28 km/h",
+    "Dust and paper blow; small branches move"
+   ],
+   [
+    "6",
+    "Strong breeze",
+    "39–49 km/h",
+    "Large branches move; umbrellas hard to use"
+   ],
+   [
+    "8",
+    "Gale",
+    "62–74 km/h",
+    "Twigs break off trees; walking is hard"
+   ],
+   [
+    "10",
+    "Storm",
+    "89–102 km/h",
+    "Trees uprooted; damage to buildings"
+   ],
+   [
+    "12",
+    "Hurricane force",
+    "118 km/h +",
+    "Widespread devastation"
+   ]
+  ],
+  "colw": [
+   0.6,
+   1.3,
+   1.1,
+   2.6
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Weather & atmosphere",
+  "title": "The greenhouse effect",
+  "items": [
+   [
+    "How it works",
+    "Sunlight passes through the air and warms the ground; greenhouse gases trap some of the heat radiated back out."
+   ],
+   [
+    "The gases",
+    "Water vapour, CO₂ (carbon dioxide), methane and nitrous oxide."
+   ],
+   [
+    "Without it",
+    "Earth would average about −18 °C instead of ~15 °C."
+   ],
+   [
+    "Climate change",
+    "Burning fossil fuels adds CO₂, trapping extra heat. CO₂ has risen from ~280 ppm (parts per million) before industry to over 420 ppm."
+   ]
+  ]
+ },
+ {
+  "kind": "grid",
+  "category": "Science",
+  "title": "Metric prefixes",
+  "items": [
+   [
+    "n",
+    "nano  10⁻⁹"
+   ],
+   [
+    "µ",
+    "micro  10⁻⁶"
+   ],
+   [
+    "m",
+    "milli  10⁻³"
+   ],
+   [
+    "k",
+    "kilo  10³"
+   ],
+   [
+    "M",
+    "mega  10⁶"
+   ],
+   [
+    "G",
+    "giga  10⁹"
+   ],
+   [
+    "T",
+    "tera  10¹²"
+   ],
+   [
+    "P",
+    "peta  10¹⁵"
+   ]
+  ],
+  "cols": 4,
+  "sub": "Each step is 1,000×. A million seconds ≈ 11.5 days; a billion seconds ≈ 32 years.",
+  "big": 130
+ },
+ {
+  "kind": "list",
+  "category": "Science",
+  "title": "Speeds worth knowing",
+  "items": [
+   [
+    "Light",
+    "~300,000 km/s. Sunlight takes ~8 min 20 s to reach Earth; moonlight ~1.3 s."
+   ],
+   [
+    "Sound in air",
+    "~343 m/s: about 1 km every 3 seconds. Faster in water (~1,500 m/s)."
+   ],
+   [
+    "Earth's spin",
+    "~1,670 km/h at the Equator."
+   ],
+   [
+    "Earth's orbit",
+    "~107,000 km/h around the Sun."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Science",
+  "title": "Temperatures worth knowing",
+  "items": [
+   [
+    "Water boils",
+    "100 °C at sea level; only ~70 °C on top of Everest."
+   ],
+   [
+    "Water freezes",
+    "0 °C (32 °F)."
+   ],
+   [
+    "Body temperature",
+    "~37 °C. Fever from ~38 °C."
+   ],
+   [
+    "Absolute zero",
+    "−273.15 °C = 0 K (kelvin): nothing can be colder."
+   ],
+   [
+    "Sun's surface",
+    "~5,500 °C. Its core: ~15 million °C."
+   ],
+   [
+    "Room temperature",
+    "~20 °C."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Science",
+  "title": "Weights and gravity",
+  "items": [
+   [
+    "1 litre of water",
+    "Weighs 1 kg. 1 ml weighs 1 g."
+   ],
+   [
+    "Gravity on Earth",
+    "9.81 m/s²: falling objects gain ~10 m/s every second."
+   ],
+   [
+    "Mass vs weight",
+    "Mass is how much stuff (kg); weight is the pull of gravity on it. On the Moon you weigh ~⅙ as much."
+   ],
+   [
+    "Density",
+    "Objects float if they are less dense than the liquid. Ice is ~9% less dense than water."
+   ]
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "Science",
+  "title": "Quick conversions",
+  "headers": [
+   "From",
+   "To",
+   "Rule of thumb"
+  ],
+  "rows": [
+   [
+    "°F",
+    "°C",
+    "Subtract 30, halve. Exact: (°F − 32) × 5 ÷ 9. −40 is the same in both."
+   ],
+   [
+    "Miles",
+    "km",
+    "× 1.6. 5 miles ≈ 8 km."
+   ],
+   [
+    "Inches",
+    "cm",
+    "× 2.54. 1 foot ≈ 30 cm."
+   ],
+   [
+    "kg",
+    "lb",
+    "× 2.2. 1 stone = 14 lb ≈ 6.35 kg."
+   ],
+   [
+    "Knots",
+    "km/h",
+    "× 1.85. 1 knot = 1 nautical mile per hour."
+   ],
+   [
+    "Litres",
+    "pints",
+    "1 litre ≈ 1.76 UK pints. 1 UK gallon ≈ 4.55 litres."
+   ]
+  ],
+  "colw": [
+   0.8,
+   0.8,
+   4
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Science",
+  "title": "Atoms",
+  "items": [
+   [
+    "Everything is made of atoms",
+    "So small that ~5 million carbon atoms fit across the full stop at the end of this sentence."
+   ],
+   [
+    "Nucleus",
+    "Protons (positive) and neutrons (no charge) in the centre hold almost all the mass."
+   ],
+   [
+    "Electrons",
+    "Negative charges around the nucleus; they make chemical bonds and electricity."
+   ],
+   [
+    "Which element?",
+    "The number of protons decides it: 1 = hydrogen, 6 = carbon, 79 = gold."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Science",
+  "title": "Laws of nature",
+  "items": [
+   [
+    "Conservation of energy",
+    "Energy is never created or destroyed, only converted (first law of thermodynamics)."
+   ],
+   [
+    "Entropy",
+    "Disorder in a closed system tends to increase: heat flows from hot to cold (second law)."
+   ],
+   [
+    "Newton 1",
+    "Objects keep doing what they're doing unless a force acts on them."
+   ],
+   [
+    "Newton 2",
+    "Force = mass × acceleration."
+   ],
+   [
+    "Newton 3",
+    "Every action has an equal and opposite reaction."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Science",
+  "title": "Life and DNA",
+  "items": [
+   [
+    "Evolution",
+    "Variation + inheritance + survival of the better-suited, over many generations (Darwin, 1859)."
+   ],
+   [
+    "DNA (deoxyribonucleic acid)",
+    "The instruction code in every cell: a double helix of four bases, A, T, C and G."
+   ],
+   [
+    "Shared DNA",
+    "Any two humans share ~99.9% of their DNA; humans and chimps ~98–99%."
+   ],
+   [
+    "Cells",
+    "An adult human body has roughly 30 trillion cells."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Science",
+  "title": "The pH scale",
+  "draw": "ph"
+ },
+ {
+  "kind": "custom",
+  "category": "Maths",
+  "title": "Speed, distance, time",
+  "sub": "Cover the letter you want: what's left shows how to get it. D on top, S and T underneath.",
+  "draw": "sdt"
+ },
+ {
+  "kind": "list",
+  "category": "Maths",
+  "title": "Travel maths",
+  "items": [
+   [
+    "Average speed",
+    "Total distance ÷ total time. Not the average of the two speeds."
+   ],
+   [
+    "km/h ↔ m/s",
+    "Divide by 3.6 to get m/s; multiply by 3.6 to get km/h. 36 km/h = 10 m/s."
+   ],
+   [
+    "Acceleration",
+    "(Final speed − start speed) ÷ time."
+   ],
+   [
+    "Fuel use",
+    "Litres ÷ km × 100 = L/100 km. 30 L over 500 km → 6 L/100 km."
+   ],
+   [
+    "Same triangle",
+    "Density = mass ÷ volume · Pressure = force ÷ area · Rate = amount ÷ time."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Maths",
+  "title": "Area and perimeter",
+  "sub": "A = area, P = perimeter, C = circumference. π (pi) ≈ 3.14159.",
+  "draw": "shapes2d"
+ },
+ {
+  "kind": "custom",
+  "category": "Maths",
+  "title": "Volume and surface area",
+  "sub": "V = volume, SA = surface area. 1 m³ = 1,000 litres; 1 cm³ = 1 ml.",
+  "draw": "shapes3d"
+ },
+ {
+  "kind": "list",
+  "category": "Maths",
+  "title": "Percentages",
+  "items": [
+   [
+    "x% of y",
+    "x × y ÷ 100. Shortcut: 10% = move the decimal point one place left."
+   ],
+   [
+    "Percentage change",
+    "(new − old) ÷ old × 100."
+   ],
+   [
+    "Up then down",
+    "Up 50% then down 50% leaves you at 75%, not 100%."
+   ],
+   [
+    "Removing VAT (value-added tax)",
+    "Price with 19% VAT is €119 → original = 119 ÷ 1.19 = €100."
+   ],
+   [
+    "They flip",
+    "8% of 25 = 25% of 8 = 2."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Maths",
+  "title": "Interest and ratios",
+  "items": [
+   [
+    "Simple interest",
+    "Principal × rate × years."
+   ],
+   [
+    "Compound interest",
+    "Amount = P × (1 + r)ⁿ, where n = number of periods."
+   ],
+   [
+    "Rule of 72",
+    "72 ÷ growth rate (%) = years to double. 6% a year → ~12 years."
+   ],
+   [
+    "Sharing in a ratio a : b",
+    "Share of a = total × a ÷ (a + b). £100 split 3 : 2 → £60 and £40."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Maths",
+  "title": "Algebra essentials",
+  "items": [
+   [
+    "Straight line",
+    "y = mx + c. m = slope (rise ÷ run), c = where it crosses the y-axis."
+   ],
+   [
+    "Quadratic formula",
+    "ax² + bx + c = 0  →  x = (−b ± √(b² − 4ac)) ÷ 2a"
+   ],
+   [
+    "Squares",
+    "(a + b)² = a² + 2ab + b²   ·   (a − b)² = a² − 2ab + b²"
+   ],
+   [
+    "Difference of two squares",
+    "a² − b² = (a + b)(a − b)"
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Maths",
+  "title": "Powers and logarithms",
+  "items": [
+   [
+    "Multiply: add powers",
+    "aᵐ × aⁿ = aᵐ⁺ⁿ"
+   ],
+   [
+    "Divide: subtract powers",
+    "aᵐ ÷ aⁿ = aᵐ⁻ⁿ"
+   ],
+   [
+    "Power of zero",
+    "a⁰ = 1 (for any a except 0)."
+   ],
+   [
+    "Negative powers",
+    "a⁻ⁿ = 1 ÷ aⁿ.   2⁻³ = ⅛"
+   ],
+   [
+    "Logarithms",
+    "A log answers \"what power?\": log₁₀(1000) = 3 because 10³ = 1000."
+   ],
+   [
+    "Square roots",
+    "√x is the number that, squared, gives x. √144 = 12."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Maths",
+  "title": "Pythagoras' theorem",
+  "draw": "pyth"
+ },
+ {
+  "kind": "custom",
+  "category": "Maths",
+  "title": "SOH CAH TOA",
+  "sub": "Trigonometry links the angles of a right-angled triangle to the lengths of its sides.",
+  "draw": "soh"
+ },
+ {
+  "kind": "list",
+  "category": "Maths",
+  "title": "Angles",
+  "items": [
+   [
+    "Triangle",
+    "Angles add up to 180°."
+   ],
+   [
+    "Quadrilateral",
+    "Angles add up to 360°."
+   ],
+   [
+    "Any polygon",
+    "Interior angles = (number of sides − 2) × 180°. Hexagon: 4 × 180 = 720°."
+   ],
+   [
+    "Full turn",
+    "360°. Right angle 90°, straight line 180°."
+   ],
+   [
+    "Distance between two points",
+    "√((x₂ − x₁)² + (y₂ − y₁)²): Pythagoras on a graph."
+   ],
+   [
+    "Circle",
+    "The diameter goes through the centre and is twice the radius."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Maths",
+  "title": "Mean, median, mode, range",
+  "draw": "stats"
+ },
+ {
+  "kind": "custom",
+  "category": "Maths",
+  "title": "The normal distribution",
+  "draw": "bell"
+ },
+ {
+  "kind": "list",
+  "category": "Maths",
+  "title": "Probability",
+  "items": [
+   [
+    "Basic probability",
+    "Favourable outcomes ÷ all outcomes. Rolling a 6: 1 ÷ 6."
+   ],
+   [
+    "Both happen (independent)",
+    "Multiply: two heads in a row = ½ × ½ = ¼."
+   ],
+   [
+    "Either happens (exclusive)",
+    "Add: rolling a 1 or a 2 = ⅙ + ⅙ = ⅓."
+   ],
+   [
+    "Factorial  n!",
+    "n × (n − 1) × … × 1. 5! = 120 ways to order 5 things."
+   ],
+   [
+    "Combinations",
+    "Order doesn't matter: n! ÷ (r!(n − r)!). Choosing 6 from 49: ~14 million."
+   ],
+   [
+    "Gambler's fallacy",
+    "Past coin flips don't change the next one: it's always 50/50."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Maths",
+  "title": "Mental maths tricks",
+  "items": [
+   [
+    "× 11 (two digits)",
+    "34 × 11 → 3, (3 + 4), 4 = 374."
+   ],
+   [
+    "Squares ending in 5",
+    "65² → 6 × 7 = 42, then add 25 → 4,225."
+   ],
+   [
+    "× 5",
+    "Multiply by 10, then halve. 48 × 5 = 480 ÷ 2 = 240."
+   ],
+   [
+    "× 9",
+    "Multiply by 10, then subtract once. 9 × 23 = 230 − 23 = 207."
+   ],
+   [
+    "BODMAS",
+    "Order of operations: Brackets, Orders (powers), Division and Multiplication, Addition and Subtraction."
+   ],
+   [
+    "Divisible by 3",
+    "If the digits add up to a multiple of 3. 471 → 12 → yes."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Maths",
+  "title": "Physics formulas",
+  "items": [
+   [
+    "Force",
+    "F = m × a (mass × acceleration), in newtons."
+   ],
+   [
+    "Weight",
+    "Mass × 9.81 on Earth."
+   ],
+   [
+    "Work / energy",
+    "Force × distance, in joules."
+   ],
+   [
+    "Kinetic energy",
+    "½mv². Doubling speed means 4× the energy: why speed kills."
+   ],
+   [
+    "Potential energy",
+    "m × g × h (mass × gravity × height)."
+   ],
+   [
+    "Power",
+    "Energy ÷ time, in watts."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Maths",
+  "title": "Electricity formulas",
+  "items": [
+   [
+    "Ohm's law",
+    "V = I × R  (voltage = current × resistance)."
+   ],
+   [
+    "Electrical power",
+    "P = V × I  (watts = volts × amps)."
+   ],
+   [
+    "Energy used",
+    "kW × hours = kWh (kilowatt-hours)."
+   ],
+   [
+    "Running cost",
+    "A 2 kW heater for 3 hours = 6 kWh. At €0.35/kWh = €2.10."
+   ],
+   [
+    "Mains",
+    "230 V in Europe and the UK; 120 V in North America."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Space",
+  "title": "The planets in order",
+  "sub": "Mercury · Venus · Earth · Mars · Jupiter · Saturn · Uranus · Neptune",
+  "draw": "solar"
+ },
+ {
+  "kind": "list",
+  "category": "Space",
+  "title": "Planet types",
+  "items": [
+   [
+    "Rocky planets",
+    "Mercury, Venus, Earth, Mars: small, solid surfaces."
+   ],
+   [
+    "Gas giants",
+    "Jupiter and Saturn: mostly hydrogen and helium. Jupiter could hold ~1,300 Earths."
+   ],
+   [
+    "Ice giants",
+    "Uranus and Neptune: water, ammonia and methane ices. Uranus spins on its side."
+   ],
+   [
+    "Hottest planet",
+    "Venus (~465 °C), not Mercury: its thick CO₂ atmosphere traps heat."
+   ],
+   [
+    "Most moons",
+    "Saturn, with well over 100 known."
+   ],
+   [
+    "Red planet",
+    "Mars is red because of iron oxide (rust) dust."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Space",
+  "title": "Earth, Moon and Sun",
+  "items": [
+   [
+    "Earth to Moon",
+    "~384,000 km. Light takes ~1.3 seconds."
+   ],
+   [
+    "Earth to Sun",
+    "~150 million km = 1 AU (astronomical unit)."
+   ],
+   [
+    "The Moon",
+    "Causes the tides and always shows us the same face. It drifts ~3.8 cm further away each year."
+   ],
+   [
+    "Sizes",
+    "The Sun is ~109 Earths wide; the Moon is ~¼ of Earth's width."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Space",
+  "title": "Why we have seasons",
+  "draw": "seasons"
+ },
+ {
+  "kind": "custom",
+  "category": "Space",
+  "title": "Phases of the Moon",
+  "draw": "moon"
+ },
+ {
+  "kind": "list",
+  "category": "Space",
+  "title": "Eclipses",
+  "items": [
+   [
+    "Solar eclipse",
+    "The Moon passes between the Sun and Earth, blocking the Sun. Never look at it without eclipse glasses."
+   ],
+   [
+    "Lunar eclipse",
+    "Earth's shadow falls on the full Moon, often turning it red (a \"blood moon\")."
+   ],
+   [
+    "Lucky coincidence",
+    "The Sun is ~400× wider than the Moon but ~400× further away, so they look the same size."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Space",
+  "title": "Big numbers in space",
+  "items": [
+   [
+    "Light-year",
+    "The distance light travels in a year: ~9.46 trillion km."
+   ],
+   [
+    "Nearest star",
+    "Proxima Centauri, ~4.2 light-years away (after the Sun)."
+   ],
+   [
+    "The Milky Way",
+    "100–400 billion stars; ~100,000 light-years across."
+   ],
+   [
+    "Ages",
+    "Universe ~13.8 billion years old; Earth ~4.5 billion."
+   ],
+   [
+    "Galaxies",
+    "Perhaps 2 trillion in the observable universe."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Space",
+  "title": "Finding north at night",
+  "draw": "polaris"
+ },
+ {
+  "kind": "grid",
+  "category": "First aid & body",
+  "title": "Emergency numbers",
+  "items": [
+   [
+    "112",
+    "EU, incl. Germany + most mobiles"
+   ],
+   [
+    "999",
+    "United Kingdom"
+   ],
+   [
+    "911",
+    "USA and Canada"
+   ],
+   [
+    "110",
+    "Police in Germany"
+   ],
+   [
+    "116 117",
+    "German out-of-hours doctor"
+   ]
+  ],
+  "cols": 3,
+  "sub": "112 works across the European Union (EU) and from most mobile phones worldwide.",
+  "big": 130,
+  "small": 40
+ },
+ {
+  "kind": "list",
+  "category": "First aid & body",
+  "title": "Someone collapses",
+  "items": [
+   [
+    "1  Danger",
+    "Check it's safe for you to approach."
+   ],
+   [
+    "2  Response",
+    "Shout and tap their shoulders."
+   ],
+   [
+    "3  Breathing",
+    "Tilt the head back, look and listen for 10 seconds."
+   ],
+   [
+    "4  Call 112",
+    "Not breathing normally? Call, put the phone on speaker, send someone for an AED (automated external defibrillator)."
+   ],
+   [
+    "5  Start CPR",
+    "Cardiopulmonary resuscitation: push hard and fast in the centre of the chest."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "First aid & body",
+  "title": "CPR",
+  "items": [
+   [
+    "Where",
+    "Heel of your hand in the centre of the chest, other hand on top, arms straight."
+   ],
+   [
+    "How deep",
+    "5–6 cm."
+   ],
+   [
+    "How fast",
+    "100–120 pushes a minute: the beat of \"Stayin' Alive\"."
+   ],
+   [
+    "Don't stop",
+    "Keep going until help arrives or an AED tells you to pause. AEDs talk you through every step."
+   ]
+  ]
+ },
+ {
+  "kind": "grid",
+  "category": "First aid & body",
+  "title": "Stroke signs: FAST",
+  "items": [
+   [
+    "F",
+    "Face drooping"
+   ],
+   [
+    "A",
+    "Arm weakness"
+   ],
+   [
+    "S",
+    "Speech slurred"
+   ],
+   [
+    "T",
+    "Time to call 112"
+   ]
+  ],
+  "cols": 4,
+  "sub": "Every minute counts: note the time symptoms started.",
+  "big": 220,
+  "small": 48
+ },
+ {
+  "kind": "list",
+  "category": "First aid & body",
+  "title": "Choking, burns, bleeding",
+  "items": [
+   [
+    "Choking adult",
+    "Up to 5 firm back blows between the shoulder blades, then up to 5 abdominal thrusts. Repeat."
+   ],
+   [
+    "Burns",
+    "Cool under running water for 20 minutes. No ice, butter or creams; cover loosely with cling film."
+   ],
+   [
+    "Heavy bleeding",
+    "Firm, direct pressure with a pad, and keep pressing."
+   ],
+   [
+    "Recovery position",
+    "Unconscious but breathing: on their side, top knee bent, head tilted back to keep the airway open."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "First aid & body",
+  "title": "Rule of 3s for survival",
+  "items": [
+   [
+    "3 minutes",
+    "without air"
+   ],
+   [
+    "3 hours",
+    "without shelter in harsh cold or heat"
+   ],
+   [
+    "3 days",
+    "without water"
+   ],
+   [
+    "3 weeks",
+    "without food"
+   ]
+  ],
+  "sub": "A rough guide for priorities, not an exact limit.",
+  "cols": 2
+ },
+ {
+  "kind": "list",
+  "category": "First aid & body",
+  "title": "Body facts",
+  "items": [
+   [
+    "206 bones",
+    "Adults have 206; babies are born with about 300 that fuse together."
+   ],
+   [
+    "~5 litres of blood",
+    "Pumped round the body about once a minute."
+   ],
+   [
+    "Resting heart rate",
+    "Typically 60–100 beats per minute."
+   ],
+   [
+    "Blood types",
+    "O-negative is the universal donor; AB-positive the universal recipient."
+   ],
+   [
+    "Sleep",
+    "Adults generally need 7–9 hours; it matters for memory and mood."
+   ],
+   [
+    "Largest organ",
+    "The skin."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "First aid & body",
+  "title": "Home safety",
+  "items": [
+   [
+    "Carbon monoxide (CO)",
+    "Odourless and deadly. A CO alarm is cheap insurance near gas boilers and stoves."
+   ],
+   [
+    "Smoke alarms",
+    "Legally required in German homes. Test them monthly."
+   ],
+   [
+    "Pan fire",
+    "Heat off, cover with a lid or damp tea towel, leave it covered. Never use water on fat or electrical fires."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Money & thinking",
+  "title": "Compound interest",
+  "draw": "compound"
+ },
+ {
+  "kind": "list",
+  "category": "Money & thinking",
+  "title": "Money basics",
+  "items": [
+   [
+    "Inflation",
+    "At 3% a year, money loses about half its buying power in 24 years."
+   ],
+   [
+    "APR vs APY",
+    "APR (annual percentage rate) is the simple yearly rate; APY (annual percentage yield) includes compounding: the real figure."
+   ],
+   [
+    "Diversification",
+    "Don't put all your eggs in one basket. Low-cost index funds are the standard default."
+   ],
+   [
+    "Emergency fund",
+    "3–6 months of costs stops small crises becoming big ones."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Money & thinking",
+  "title": "Thinking traps part 1",
+  "items": [
+   [
+    "Correlation is not causation",
+    "Ice-cream sales and drownings both rise in summer; one doesn't cause the other."
+   ],
+   [
+    "Survivorship bias",
+    "You only hear from the winners, so success looks easier than it is."
+   ],
+   [
+    "Confirmation bias",
+    "We notice evidence that agrees with us. Ask: what would change my mind?"
+   ],
+   [
+    "Sunk cost fallacy",
+    "Money or time already spent shouldn't decide what you do next."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Money & thinking",
+  "title": "Thinking tools part 2",
+  "items": [
+   [
+    "Base rates",
+    "Before judging how likely something is, ask how common it is in general."
+   ],
+   [
+    "Occam's razor",
+    "The simplest explanation that fits the facts is usually the best place to start."
+   ],
+   [
+    "Pareto principle (80/20)",
+    "A small share of causes often drives most of the results."
+   ],
+   [
+    "Second-order thinking",
+    "Ask \"and then what?\" one step further than feels necessary."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "History",
+  "title": "Humanity: the very long view",
+  "draw": "timeline",
+  "data": {
+   "events": [
+    [
+     "300,000 BC",
+     "Homo sapiens appears in Africa"
+    ],
+    [
+     "10,000 BC",
+     "Farming begins in the Middle East"
+    ],
+    [
+     "3200 BC",
+     "Writing invented in Mesopotamia"
+    ],
+    [
+     "2560 BC",
+     "Great Pyramid of Giza built"
+    ],
+    [
+     "500s BC",
+     "Classical Athens: democracy, philosophy"
+    ],
+    [
+     "476 AD",
+     "Western Roman Empire falls"
+    ],
+    [
+     "1440",
+     "Gutenberg's printing press, Mainz"
+    ]
+   ]
+  }
+ },
+ {
+  "kind": "custom",
+  "category": "History",
+  "title": "Humanity: the modern era",
+  "draw": "timeline",
+  "data": {
+   "events": [
+    [
+     "1492",
+     "Columbus reaches the Americas"
+    ],
+    [
+     "1760",
+     "Industrial Revolution begins in Britain"
+    ],
+    [
+     "1914–18",
+     "First World War"
+    ],
+    [
+     "1939–45",
+     "Second World War"
+    ],
+    [
+     "1969",
+     "First humans on the Moon"
+    ],
+    [
+     "1989–90",
+     "Berlin Wall falls; Germany reunified"
+    ],
+    [
+     "1991",
+     "World Wide Web goes public"
+    ],
+    [
+     "2007",
+     "Smartphone era begins"
+    ]
+   ]
+  }
+ },
+ {
+  "kind": "list",
+  "category": "History",
+  "title": "Ancient civilisations",
+  "items": [
+   [
+    "Mesopotamia (Iraq)",
+    "Sumerians invent writing (cuneiform) and the wheel, ~3500 BC. Hammurabi's law code, ~1750 BC."
+   ],
+   [
+    "Ancient Egypt  3100–30 BC",
+    "Pharaohs, hieroglyphs, the Great Pyramid (~2560 BC). Ends when Cleopatra dies and Rome takes over."
+   ],
+   [
+    "Ancient China",
+    "Shang dynasty writing (~1600 BC). Qin Shi Huang unifies China in 221 BC and starts the Great Wall."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "History",
+  "title": "Greece and Rome",
+  "items": [
+   [
+    "Ancient Greece",
+    "Olympic Games (776 BC), Athenian democracy, Socrates, Plato, Aristotle."
+   ],
+   [
+    "Alexander the Great",
+    "Conquered from Greece to India; died 323 BC aged 32."
+   ],
+   [
+    "Roman Republic → Empire",
+    "Republic from 509 BC; Julius Caesar assassinated 44 BC; Augustus first emperor 27 BC."
+   ],
+   [
+    "Christian Rome",
+    "Christianity becomes the state religion in 380 AD; the West falls in 476."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "History",
+  "title": "The Middle Ages  (~500–1500)",
+  "items": [
+   [
+    "Byzantine Empire",
+    "The eastern Roman Empire lasts until Constantinople falls to the Ottomans in 1453."
+   ],
+   [
+    "Islam",
+    "Founded by Muhammad in the 7th century; its golden age gives us algebra and preserves Greek learning."
+   ],
+   [
+    "Charlemagne and the Vikings",
+    "Charlemagne crowned emperor in 800; Viking raids ~793–1066."
+   ],
+   [
+    "Mongols",
+    "Genghis Khan's empire becomes the largest land empire ever (13th century)."
+   ],
+   [
+    "Black Death  1347–51",
+    "Plague kills perhaps a third of Europe."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "History",
+  "title": "Renaissance and Reformation",
+  "items": [
+   [
+    "Renaissance",
+    "Rebirth of art and learning in Italy, 14th–16th centuries: Leonardo da Vinci, Michelangelo."
+   ],
+   [
+    "Reformation  1517",
+    "Martin Luther's 95 Theses split Western Christianity into Catholic and Protestant."
+   ],
+   [
+    "Age of exploration",
+    "Vasco da Gama reaches India by sea (1498); Magellan's expedition circles the globe (1519–22)."
+   ],
+   [
+    "Scientific Revolution",
+    "Copernicus, Galileo and Newton remake our picture of the universe."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "History",
+  "title": "Age of revolutions",
+  "items": [
+   [
+    "American Revolution",
+    "Declaration of Independence, 4 July 1776."
+   ],
+   [
+    "French Revolution",
+    "From 1789: \"Liberty, equality, fraternity\"; the monarchy falls."
+   ],
+   [
+    "Napoleon",
+    "Crowned emperor 1804; finally defeated at Waterloo, 1815."
+   ],
+   [
+    "Industrial Revolution",
+    "From ~1760: steam, factories, railways and mass cities, starting in Britain."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "History",
+  "title": "The 19th century",
+  "items": [
+   [
+    "Abolition of slavery",
+    "British Empire 1833; USA 1865 after the Civil War (1861–65)."
+   ],
+   [
+    "New nations",
+    "Italy unified 1861; Germany unified 1871."
+   ],
+   [
+    "Scramble for Africa",
+    "European powers carve up the continent, 1880s–1914."
+   ],
+   [
+    "British Empire",
+    "At its peak it covered about a quarter of the world's land."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "History",
+  "title": "World wars",
+  "items": [
+   [
+    "WWI  1914–1918",
+    "Triggered by the assassination of Archduke Franz Ferdinand in Sarajevo. Trench warfare; ~17 million dead."
+   ],
+   [
+    "Between the wars",
+    "Russian Revolution (1917) creates the Soviet Union; the 1929 Wall Street Crash starts the Great Depression."
+   ],
+   [
+    "WWII  1939–1945",
+    "Begins with Germany invading Poland. The Holocaust murders six million Jews. ~70–85 million dead, the deadliest war in history."
+   ],
+   [
+    "The end",
+    "Germany surrenders in May 1945; Japan in August after atomic bombs on Hiroshima and Nagasaki."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "History",
+  "title": "Cold War and after",
+  "items": [
+   [
+    "Cold War  1947–1991",
+    "USA vs USSR (Union of Soviet Socialist Republics): Korea, the Cuban Missile Crisis (1962), Vietnam, the space race."
+   ],
+   [
+    "Decolonisation",
+    "India independent 1947; most of Africa in the 1950s–60s."
+   ],
+   [
+    "End of apartheid",
+    "South Africa, 1994: Nelson Mandela becomes president."
+   ],
+   [
+    "1989–1991",
+    "The Berlin Wall falls and the Soviet Union collapses."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "History",
+  "title": "The 21st century",
+  "items": [
+   [
+    "2001",
+    "11 September attacks in the US; wars in Afghanistan and Iraq follow."
+   ],
+   [
+    "2008",
+    "Global financial crisis."
+   ],
+   [
+    "2016–2020",
+    "UK votes for Brexit (2016) and leaves the EU on 31 January 2020."
+   ],
+   [
+    "2020",
+    "COVID-19 pandemic."
+   ],
+   [
+    "2022",
+    "Russia's full-scale invasion of Ukraine."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "History",
+  "title": "UK, Great Britain, British Isles",
+  "draw": "ukmap"
+ },
+ {
+  "kind": "table",
+  "category": "History",
+  "title": "Britain: key dates part 1",
+  "headers": [
+   "Year",
+   "What happened"
+  ],
+  "rows": [
+   [
+    "43 AD",
+    "Romans invade; Hadrian's Wall built ~122 AD"
+   ],
+   [
+    "1066",
+    "Battle of Hastings: William the Conqueror's Norman conquest"
+   ],
+   [
+    "1215",
+    "Magna Carta limits the king's power"
+   ],
+   [
+    "1314",
+    "Battle of Bannockburn: Robert the Bruce secures Scottish independence"
+   ],
+   [
+    "1534",
+    "Henry VIII breaks with Rome: the Church of England"
+   ],
+   [
+    "1588",
+    "Spanish Armada defeated under Elizabeth I"
+   ],
+   [
+    "1603 / 1707",
+    "Union of the Crowns, then Acts of Union create Great Britain"
+   ]
+  ],
+  "colw": [
+   1,
+   4
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "History",
+  "title": "Britain: key dates part 2",
+  "headers": [
+   "Year",
+   "What happened"
+  ],
+  "rows": [
+   [
+    "1642–1660",
+    "Civil Wars; Charles I executed 1649; Cromwell; monarchy restored 1660"
+   ],
+   [
+    "1837–1901",
+    "Queen Victoria"
+   ],
+   [
+    "1918 / 1928",
+    "Women win the vote (all women equally by 1928)"
+   ],
+   [
+    "1948",
+    "NHS (National Health Service) founded"
+   ],
+   [
+    "1999",
+    "Scottish Parliament reopens"
+   ],
+   [
+    "2014",
+    "Scotland votes to stay in the UK (55–45)"
+   ],
+   [
+    "1952–2022",
+    "Elizabeth II, the longest reign in British history; Charles III succeeds"
+   ]
+  ],
+  "colw": [
+   1,
+   4
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "History",
+  "title": "Germany: key dates part 1",
+  "headers": [
+   "Year",
+   "What happened"
+  ],
+  "rows": [
+   [
+    "9 AD",
+    "Teutoburg Forest: Germanic tribes stop Rome east of the Rhine"
+   ],
+   [
+    "962–1806",
+    "Holy Roman Empire: hundreds of states under one emperor"
+   ],
+   [
+    "1517",
+    "Luther's Reformation begins in Wittenberg"
+   ],
+   [
+    "1618–1648",
+    "Thirty Years' War devastates the German lands"
+   ],
+   [
+    "1871",
+    "Bismarck unifies Germany under Kaiser Wilhelm I"
+   ],
+   [
+    "1918–1923",
+    "Kaiser abdicates; Weimar Republic; hyperinflation"
+   ]
+  ],
+  "colw": [
+   1,
+   4
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "History",
+  "title": "Germany: key dates part 2",
+  "headers": [
+   "Year",
+   "What happened"
+  ],
+  "rows": [
+   [
+    "1933–1945",
+    "Nazi dictatorship, the Holocaust and WWII"
+   ],
+   [
+    "1949",
+    "Split into West Germany (FRG) and East Germany (GDR)"
+   ],
+   [
+    "1961",
+    "Berlin Wall built"
+   ],
+   [
+    "9 Nov 1989",
+    "The Wall opens"
+   ],
+   [
+    "3 Oct 1990",
+    "Reunification, now a public holiday"
+   ],
+   [
+    "Chancellors",
+    "Adenauer, Brandt, Kohl (reunification), Schröder, Merkel (2005–21)"
+   ]
+  ],
+  "colw": [
+   1,
+   4
+  ],
+  "note": "FRG = Federal Republic of Germany; GDR = German Democratic Republic. North Rhine-Westphalia (capital Düsseldorf) is the most populous state."
+ },
+ {
+  "kind": "list",
+  "category": "World",
+  "title": "The United Nations",
+  "items": [
+   [
+    "UN (United Nations)",
+    "Founded 1945, headquarters in New York; 193 member states."
+   ],
+   [
+    "Security Council",
+    "5 permanent members with a veto: USA, UK, France, Russia, China."
+   ],
+   [
+    "Observers",
+    "The Vatican (Holy See) and Palestine are non-member observer states."
+   ],
+   [
+    "Agencies",
+    "WHO (World Health Organization), UNICEF (children), UNESCO (culture and heritage)."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "World",
+  "title": "Europe's clubs",
+  "items": [
+   [
+    "EU (European Union)",
+    "27 member states. Commission in Brussels; Parliament in Strasbourg and Brussels."
+   ],
+   [
+    "Eurozone",
+    "20 EU countries use the euro."
+   ],
+   [
+    "Schengen Area",
+    "Passport-free travel; includes non-EU Norway, Iceland and Switzerland."
+   ],
+   [
+    "NATO (North Atlantic Treaty Organization)",
+    "Military alliance from 1949: an attack on one is an attack on all (Article 5). 32 members."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "World",
+  "title": "Global groups",
+  "items": [
+   [
+    "G7 (Group of Seven)",
+    "USA, UK, Germany, France, Italy, Japan, Canada."
+   ],
+   [
+    "G20",
+    "The G7 plus major emerging economies and the EU."
+   ],
+   [
+    "IMF (International Monetary Fund)",
+    "Lends to countries in financial trouble."
+   ],
+   [
+    "World Bank",
+    "Funds development projects."
+   ],
+   [
+    "WTO (World Trade Organization)",
+    "Sets the rules of international trade."
+   ],
+   [
+    "Commonwealth",
+    "56 countries, mostly former British territories."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "World",
+  "title": "Types of government",
+  "items": [
+   [
+    "Democracy",
+    "People choose leaders by vote."
+   ],
+   [
+    "Parliamentary system",
+    "The head of government comes from parliament (UK, Germany)."
+   ],
+   [
+    "Presidential system",
+    "The president is elected separately from the legislature (USA)."
+   ],
+   [
+    "Constitutional monarchy",
+    "A king or queen is head of state, but elected politicians govern (UK, Netherlands, Spain, Japan)."
+   ],
+   [
+    "Federal state",
+    "Power shared between national and regional governments (Germany's 16 Länder, the 50 US states)."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "World",
+  "title": "Who runs what",
+  "items": [
+   [
+    "Separation of powers",
+    "Legislature makes laws · executive runs things · judiciary (courts) judges."
+   ],
+   [
+    "Germany",
+    "The Chancellor leads the government; the President is a largely ceremonial head of state."
+   ],
+   [
+    "United Kingdom",
+    "The Prime Minister leads the government; the monarch is head of state."
+   ],
+   [
+    "USA",
+    "The President is both head of state and head of government."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "World",
+  "title": "Economics part 1",
+  "items": [
+   [
+    "GDP (gross domestic product)",
+    "The total value of everything a country produces in a year."
+   ],
+   [
+    "Recession",
+    "Commonly: two quarters in a row of falling GDP."
+   ],
+   [
+    "Inflation",
+    "Prices rising. Central banks raise interest rates to cool it."
+   ],
+   [
+    "Central banks",
+    "ECB (European Central Bank) for the eurozone, Bank of England for the UK, the Fed (Federal Reserve) for the USA."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "World",
+  "title": "Economics part 2",
+  "items": [
+   [
+    "Supply and demand",
+    "Scarce, wanted things get pricier; plentiful, unwanted things get cheaper."
+   ],
+   [
+    "Fiscal policy",
+    "Government taxing and spending."
+   ],
+   [
+    "Monetary policy",
+    "A central bank controlling money and interest rates."
+   ],
+   [
+    "Stocks",
+    "Part-ownership of a company."
+   ],
+   [
+    "Bonds",
+    "Loans to a government or company that pay interest."
+   ]
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "People & ideas",
+  "title": "Great scientists part 1",
+  "headers": [
+   "Who",
+   "Known for",
+   "When"
+  ],
+  "rows": [
+   [
+    "Archimedes",
+    "Buoyancy (\"Eureka!\") and levers",
+    "~250 BC"
+   ],
+   [
+    "Nicolaus Copernicus",
+    "Earth orbits the Sun",
+    "1543"
+   ],
+   [
+    "Galileo Galilei",
+    "Telescope astronomy; moons of Jupiter",
+    "1610"
+   ],
+   [
+    "Isaac Newton",
+    "Gravity, laws of motion, calculus",
+    "1687"
+   ],
+   [
+    "Charles Darwin",
+    "Evolution by natural selection",
+    "1859"
+   ],
+   [
+    "Gregor Mendel",
+    "Genetics, through pea plants",
+    "1866"
+   ]
+  ],
+  "colw": [
+   2,
+   3,
+   1
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "People & ideas",
+  "title": "Great scientists part 2",
+  "headers": [
+   "Who",
+   "Known for",
+   "When"
+  ],
+  "rows": [
+   [
+    "Michael Faraday",
+    "Electromagnetism; the electric motor",
+    "1820s–30s"
+   ],
+   [
+    "James Clerk Maxwell",
+    "Equations of electromagnetism (Scottish)",
+    "1865"
+   ],
+   [
+    "Dmitri Mendeleev",
+    "The periodic table",
+    "1869"
+   ],
+   [
+    "Louis Pasteur",
+    "Germ theory, pasteurisation, vaccines",
+    "1860s–80s"
+   ],
+   [
+    "Marie Curie",
+    "Radioactivity; first person to win two Nobel Prizes",
+    "1903, 1911"
+   ],
+   [
+    "Albert Einstein",
+    "Relativity, E = mc² (German-born)",
+    "1905, 1915"
+   ]
+  ],
+  "colw": [
+   2,
+   3,
+   1
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "People & ideas",
+  "title": "Inventors part 1",
+  "headers": [
+   "Who",
+   "Invented",
+   "When"
+  ],
+  "rows": [
+   [
+    "James Watt",
+    "Improved steam engine (Scottish)",
+    "1769"
+   ],
+   [
+    "Alexander Graham Bell",
+    "Telephone patent (Scottish-born)",
+    "1876"
+   ],
+   [
+    "Thomas Edison",
+    "Practical light bulb, phonograph",
+    "1879"
+   ],
+   [
+    "Karl Benz",
+    "First practical car (German)",
+    "1886"
+   ],
+   [
+    "Wilhelm Röntgen",
+    "X-rays (German)",
+    "1895"
+   ],
+   [
+    "Wright brothers",
+    "First powered flight",
+    "1903"
+   ]
+  ],
+  "colw": [
+   2,
+   3,
+   1
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "People & ideas",
+  "title": "Inventors part 2",
+  "headers": [
+   "Who",
+   "Breakthrough",
+   "When"
+  ],
+  "rows": [
+   [
+    "John Logie Baird",
+    "Early television (Scottish)",
+    "1926"
+   ],
+   [
+    "Alexander Fleming",
+    "Penicillin, the first antibiotic (Scottish)",
+    "1928"
+   ],
+   [
+    "Alan Turing",
+    "Computing theory; Enigma codebreaking",
+    "1936–45"
+   ],
+   [
+    "Watson, Crick and Franklin",
+    "The double-helix structure of DNA",
+    "1953"
+   ],
+   [
+    "Tim Berners-Lee",
+    "The World Wide Web",
+    "1989"
+   ],
+   [
+    "Alfred Nobel",
+    "Dynamite; founded the Nobel Prizes",
+    "1867"
+   ]
+  ],
+  "colw": [
+   2,
+   3,
+   1
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "People & ideas",
+  "title": "Inventions that changed everything",
+  "items": [
+   [
+    "Fire and the wheel",
+    "Cooking, warmth, transport."
+   ],
+   [
+    "Writing and paper",
+    "Paper came from China, ~100 AD."
+   ],
+   [
+    "Gunpowder and the compass",
+    "Both from China."
+   ],
+   [
+    "The printing press",
+    "Gutenberg, ~1440: cheap books for everyone."
+   ],
+   [
+    "Vaccines and antibiotics",
+    "Doubled human life expectancy alongside clean water."
+   ],
+   [
+    "The transistor (1947)",
+    "The building block of every computer and phone."
+   ]
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "People & ideas",
+  "title": "World religions",
+  "headers": [
+   "Religion",
+   "Followers",
+   "Origin",
+   "Key text / figure"
+  ],
+  "rows": [
+   [
+    "Christianity",
+    "~2.4 billion",
+    "1st century AD, Judea",
+    "Bible; Jesus"
+   ],
+   [
+    "Islam",
+    "~2 billion",
+    "7th century AD, Arabia",
+    "Quran; Prophet Muhammad"
+   ],
+   [
+    "Hinduism",
+    "~1.2 billion",
+    "Indian subcontinent, ancient",
+    "Vedas, Bhagavad Gita"
+   ],
+   [
+    "Buddhism",
+    "~500 million",
+    "~5th century BC, India",
+    "Siddhartha Gautama"
+   ],
+   [
+    "Sikhism",
+    "~25–30 million",
+    "15th century, Punjab",
+    "Guru Granth Sahib; Guru Nanak"
+   ],
+   [
+    "Judaism",
+    "~15 million",
+    "Ancient Israel",
+    "Torah; Abraham, Moses"
+   ]
+  ],
+  "colw": [
+   1.3,
+   1.2,
+   1.8,
+   2
+  ],
+  "note": "Judaism, Christianity and Islam all trace back to Abraham: the Abrahamic religions."
+ },
+ {
+  "kind": "list",
+  "category": "People & ideas",
+  "title": "Branches of the big faiths",
+  "items": [
+   [
+    "Christianity",
+    "Catholic, Orthodox and Protestant."
+   ],
+   [
+    "Islam",
+    "Sunni (~85–90%) and Shia."
+   ],
+   [
+    "Buddhism",
+    "Theravada (South-East Asia) and Mahayana (East Asia)."
+   ],
+   [
+    "Judaism",
+    "Orthodox, Conservative and Reform."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "People & ideas",
+  "title": "Ancient philosophers",
+  "items": [
+   [
+    "Confucius (China)",
+    "Ethics, respect and social harmony."
+   ],
+   [
+    "Laozi (China)",
+    "Founder of Taoism: live in harmony with the natural way."
+   ],
+   [
+    "Socrates",
+    "Question everything. Wrote nothing himself."
+   ],
+   [
+    "Plato",
+    "Socrates' student; the allegory of the cave."
+   ],
+   [
+    "Aristotle",
+    "Plato's student: logic, ethics and science; tutored Alexander the Great."
+   ],
+   [
+    "The Stoics",
+    "Seneca, Epictetus, Marcus Aurelius: control what you can, accept what you can't."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "People & ideas",
+  "title": "Modern philosophers",
+  "items": [
+   [
+    "Descartes",
+    "\"I think, therefore I am.\""
+   ],
+   [
+    "John Locke",
+    "Natural rights; inspired the US founders."
+   ],
+   [
+    "Adam Smith (Scottish)",
+    "The Wealth of Nations: father of modern economics."
+   ],
+   [
+    "David Hume (Edinburgh)",
+    "Empiricism and scepticism."
+   ],
+   [
+    "Kant, Hegel, Marx, Nietzsche",
+    "All German: duty-based ethics; history; The Communist Manifesto (1848); \"God is dead\"."
+   ],
+   [
+    "Sartre and de Beauvoir",
+    "Existentialism: life has no given meaning, so we create our own."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "People & ideas",
+  "title": "Big ideas in ethics",
+  "items": [
+   [
+    "Utilitarianism",
+    "Bentham and Mill: the right act produces the most good for the most people."
+   ],
+   [
+    "Duty ethics",
+    "Kant: some acts are right or wrong regardless of results. Treat people as ends, never merely as means."
+   ],
+   [
+    "Virtue ethics",
+    "Aristotle: become a good person and good actions follow."
+   ],
+   [
+    "The Golden Rule",
+    "Treat others as you'd want to be treated: found in almost every culture."
+   ]
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "People & ideas",
+  "title": "Greek and Roman gods",
+  "headers": [
+   "Greek",
+   "Roman",
+   "God of"
+  ],
+  "rows": [
+   [
+    "Zeus",
+    "Jupiter",
+    "King of the gods, sky, thunder"
+   ],
+   [
+    "Hera",
+    "Juno",
+    "Marriage, queen of the gods"
+   ],
+   [
+    "Poseidon",
+    "Neptune",
+    "The sea"
+   ],
+   [
+    "Hades",
+    "Pluto",
+    "The underworld"
+   ],
+   [
+    "Athena",
+    "Minerva",
+    "Wisdom and war strategy"
+   ],
+   [
+    "Ares",
+    "Mars",
+    "War"
+   ],
+   [
+    "Aphrodite",
+    "Venus",
+    "Love and beauty"
+   ],
+   [
+    "Hermes",
+    "Mercury",
+    "Messenger, travel, trade"
+   ]
+  ],
+  "colw": [
+   1,
+   1,
+   2.2
+  ],
+  "note": "The planets are named after the Roman gods. Apollo (sun, music) kept the same name in both."
+ },
+ {
+  "kind": "list",
+  "category": "People & ideas",
+  "title": "Norse and Egyptian myths",
+  "items": [
+   [
+    "Odin (Woden)",
+    "Chief Norse god: gives us Wednesday."
+   ],
+   [
+    "Thor",
+    "God of thunder: Thursday."
+   ],
+   [
+    "Tyr and Frigg",
+    "Tuesday and Friday."
+   ],
+   [
+    "Loki",
+    "The Norse trickster."
+   ],
+   [
+    "Ra and Osiris",
+    "Egyptian sun god; god of the afterlife."
+   ],
+   [
+    "Anubis",
+    "Jackal-headed god of mummification."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "People & ideas",
+  "title": "Phrases from myths",
+  "items": [
+   [
+    "Achilles' heel",
+    "A fatal weak spot."
+   ],
+   [
+    "Pandora's box",
+    "Something that unleashes many troubles."
+   ],
+   [
+    "Trojan horse",
+    "A trick that gets an enemy inside your defences."
+   ],
+   [
+    "Herculean task",
+    "A job needing enormous effort."
+   ],
+   [
+    "Narcissism",
+    "From Narcissus, who fell in love with his reflection."
+   ],
+   [
+    "The Midas touch",
+    "Everything you handle turns to money."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Culture",
+  "title": "Painters everyone knows part 1",
+  "items": [
+   [
+    "Leonardo da Vinci",
+    "Mona Lisa (Louvre, Paris), The Last Supper."
+   ],
+   [
+    "Michelangelo",
+    "Sistine Chapel ceiling; the statue of David."
+   ],
+   [
+    "Rembrandt",
+    "The Night Watch (Amsterdam)."
+   ],
+   [
+    "Vermeer",
+    "Girl with a Pearl Earring."
+   ],
+   [
+    "Vincent van Gogh",
+    "The Starry Night, Sunflowers. Sold almost nothing in his lifetime."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Culture",
+  "title": "Painters everyone knows part 2",
+  "items": [
+   [
+    "Claude Monet",
+    "Water Lilies. Impressionism is named after his Impression, Sunrise."
+   ],
+   [
+    "Edvard Munch",
+    "The Scream."
+   ],
+   [
+    "Pablo Picasso",
+    "Cubism; Guernica."
+   ],
+   [
+    "Salvador Dalí",
+    "Surrealism; melting clocks."
+   ],
+   [
+    "Andy Warhol",
+    "Pop Art; Campbell's soup cans."
+   ],
+   [
+    "Frida Kahlo",
+    "Vivid self-portraits."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Culture",
+  "title": "Art movements in order",
+  "draw": "movements"
+ },
+ {
+  "kind": "list",
+  "category": "Culture",
+  "title": "Classics of literature",
+  "items": [
+   [
+    "Homer",
+    "The Iliad and The Odyssey."
+   ],
+   [
+    "Dante",
+    "The Divine Comedy."
+   ],
+   [
+    "William Shakespeare  1564–1616",
+    "Hamlet, Macbeth, Romeo and Juliet, King Lear; coined hundreds of everyday phrases."
+   ],
+   [
+    "Cervantes",
+    "Don Quixote, often called the first modern novel."
+   ],
+   [
+    "Goethe",
+    "Faust; Germany's national poet. Schiller wrote the \"Ode to Joy\"."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Culture",
+  "title": "Scottish writers",
+  "items": [
+   [
+    "Robert Burns",
+    "Scotland's national poet; \"Auld Lang Syne\"."
+   ],
+   [
+    "Walter Scott",
+    "Ivanhoe; Edinburgh's Waverley station is named after his novels."
+   ],
+   [
+    "Robert Louis Stevenson",
+    "Treasure Island; Jekyll and Hyde."
+   ],
+   [
+    "Arthur Conan Doyle",
+    "Sherlock Holmes."
+   ],
+   [
+    "J.K. Rowling",
+    "Wrote much of Harry Potter in Edinburgh cafés."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Culture",
+  "title": "Great novelists",
+  "items": [
+   [
+    "Jane Austen",
+    "Pride and Prejudice."
+   ],
+   [
+    "Charles Dickens",
+    "Oliver Twist, A Christmas Carol."
+   ],
+   [
+    "Leo Tolstoy",
+    "War and Peace."
+   ],
+   [
+    "Fyodor Dostoevsky",
+    "Crime and Punishment."
+   ],
+   [
+    "Mark Twain and Herman Melville",
+    "Huckleberry Finn; Moby-Dick."
+   ],
+   [
+    "F. Scott Fitzgerald",
+    "The Great Gatsby."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Culture",
+  "title": "20th-century books to know",
+  "items": [
+   [
+    "Franz Kafka",
+    "The Metamorphosis: a man wakes up as an insect."
+   ],
+   [
+    "George Orwell",
+    "1984 (\"Big Brother\") and Animal Farm."
+   ],
+   [
+    "Aldous Huxley",
+    "Brave New World."
+   ],
+   [
+    "J.R.R. Tolkien",
+    "The Hobbit; The Lord of the Rings."
+   ],
+   [
+    "Gabriel García Márquez",
+    "One Hundred Years of Solitude."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Culture",
+  "title": "Classical music",
+  "items": [
+   [
+    "Baroque  1600–1750",
+    "Bach, Vivaldi (The Four Seasons), Handel."
+   ],
+   [
+    "Classical  1750–1820",
+    "Mozart, Haydn."
+   ],
+   [
+    "Romantic  1820–1900",
+    "Chopin, Wagner, Tchaikovsky. Beethoven bridges the two eras."
+   ],
+   [
+    "Beethoven",
+    "Born in Bonn; wrote his Ninth Symphony almost completely deaf. Its \"Ode to Joy\" is the EU anthem."
+   ],
+   [
+    "The orchestra",
+    "Four sections: strings, woodwind, brass, percussion."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Culture",
+  "title": "Popular music milestones",
+  "items": [
+   [
+    "Early 1900s",
+    "Blues and jazz grow from African-American communities."
+   ],
+   [
+    "1950s",
+    "Rock 'n' roll and Elvis Presley."
+   ],
+   [
+    "1960s",
+    "The Beatles."
+   ],
+   [
+    "1970s",
+    "Disco, punk and hip-hop (born in the Bronx, New York)."
+   ],
+   [
+    "Düsseldorf",
+    "Kraftwerk pioneered electronic pop here in the 1970s."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Culture",
+  "title": "Film",
+  "items": [
+   [
+    "First film screening",
+    "The Lumière brothers, Paris, 1895."
+   ],
+   [
+    "First talkie",
+    "The Jazz Singer, 1927."
+   ],
+   [
+    "Awards and festivals",
+    "Oscars (US Academy Awards); Cannes, Venice and the Berlinale in Europe."
+   ],
+   [
+    "Directors to know",
+    "Hitchcock, Kubrick, Spielberg, Kurosawa, Fritz Lang (Metropolis), Scorsese, Nolan."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Nature",
+  "title": "Animal records part 1",
+  "items": [
+   [
+    "Largest animal ever",
+    "Blue whale: ~30 m, up to ~150 tonnes."
+   ],
+   [
+    "Largest land animal",
+    "African elephant."
+   ],
+   [
+    "Tallest animal",
+    "Giraffe: ~5.5 m."
+   ],
+   [
+    "Fastest land animal",
+    "Cheetah: ~110 km/h in short bursts."
+   ],
+   [
+    "Fastest animal overall",
+    "Peregrine falcon diving: ~390 km/h."
+   ],
+   [
+    "Largest bird",
+    "Ostrich, which can't fly."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Nature",
+  "title": "Nature records part 2",
+  "items": [
+   [
+    "Longest-lived vertebrate",
+    "Greenland shark: ~400 years."
+   ],
+   [
+    "Deadliest animal to humans",
+    "The mosquito, by spreading malaria."
+   ],
+   [
+    "Largest living organism",
+    "A honey fungus in Oregon, ~9 km² underground."
+   ],
+   [
+    "Tallest tree",
+    "Coast redwood: ~116 m."
+   ],
+   [
+    "Oldest trees",
+    "Bristlecone pines: over 4,800 years."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Nature",
+  "title": "How life is classified",
+  "sub": "Our own classification, from the broadest group to the narrowest.",
+  "draw": "ladder"
+ },
+ {
+  "kind": "list",
+  "category": "Nature",
+  "title": "Animal groups",
+  "items": [
+   [
+    "Mammals",
+    "Warm-blooded, hair, feed young on milk. Whales, dolphins and bats are mammals."
+   ],
+   [
+    "Birds",
+    "Feathers, lay eggs; descended from dinosaurs."
+   ],
+   [
+    "Reptiles",
+    "Scaly, cold-blooded: snakes, lizards, turtles, crocodiles."
+   ],
+   [
+    "Amphibians",
+    "Start life in water, then move to land: frogs, newts."
+   ],
+   [
+    "Fish",
+    "Gills and fins."
+   ],
+   [
+    "Invertebrates",
+    "No backbone: insects, spiders, octopuses. About 97% of all animal species."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Nature",
+  "title": "Odd animal facts",
+  "items": [
+   [
+    "Octopuses",
+    "Three hearts and blue blood."
+   ],
+   [
+    "Spiders vs insects",
+    "Spiders are arachnids with 8 legs; insects have 6."
+   ],
+   [
+    "Crows",
+    "A group of crows is a \"murder\". They recognise human faces."
+   ],
+   [
+    "Koalas",
+    "Sleep up to 20 hours a day."
+   ],
+   [
+    "Sharks",
+    "Older than trees: around for ~450 million years."
+   ],
+   [
+    "Hamsters",
+    "Can carry food in cheek pouches that stretch back to their hips."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Nature",
+  "title": "How life gets energy",
+  "items": [
+   [
+    "Photosynthesis",
+    "Plants turn sunlight, water and CO₂ into sugar and release oxygen."
+   ],
+   [
+    "Ocean oxygen",
+    "About half of Earth's oxygen comes from tiny ocean plankton."
+   ],
+   [
+    "Food chain",
+    "Producers (plants) → herbivores → carnivores → decomposers (fungi, bacteria)."
+   ],
+   [
+    "Energy loss",
+    "Only ~10% of energy passes up each step, which is why there are few top predators."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Nature",
+  "title": "Biomes of the world",
+  "items": [
+   [
+    "Tropical rainforest",
+    "The most species; the Amazon is the largest."
+   ],
+   [
+    "Savanna",
+    "Grassland with scattered trees: lions, zebras."
+   ],
+   [
+    "Desert",
+    "Under 250 mm of rain a year."
+   ],
+   [
+    "Temperate forest",
+    "Four seasons; most of Germany and the UK."
+   ],
+   [
+    "Taiga",
+    "Boreal conifer forest: the largest land biome."
+   ],
+   [
+    "Tundra",
+    "Frozen subsoil, no trees."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Nature",
+  "title": "Dinosaurs and extinctions",
+  "items": [
+   [
+    "Dinosaurs",
+    "Ruled for ~165 million years; died out ~66 million years ago."
+   ],
+   [
+    "The asteroid",
+    "Most likely cause: an impact near Mexico's Yucatán Peninsula (Chicxulub crater)."
+   ],
+   [
+    "Birds",
+    "Birds are living dinosaurs."
+   ],
+   [
+    "Five mass extinctions",
+    "The worst, ~252 million years ago, wiped out ~90% of species."
+   ]
+  ]
+ },
+ {
+  "kind": "grid",
+  "category": "Language",
+  "title": "Roman numerals",
+  "items": [
+   [
+    "I",
+    "1"
+   ],
+   [
+    "V",
+    "5"
+   ],
+   [
+    "X",
+    "10"
+   ],
+   [
+    "L",
+    "50"
+   ],
+   [
+    "C",
+    "100"
+   ],
+   [
+    "D",
+    "500"
+   ],
+   [
+    "M",
+    "1,000"
+   ]
+  ],
+  "cols": 7,
+  "sub": "A smaller numeral before a bigger one subtracts: IV = 4, IX = 9, XL = 40, XC = 90, CM = 900.",
+  "big": 150,
+  "small": 56,
+  "note": "2026 = MM (2000) + XX (20) + VI (6) = MMXXVI."
+ },
+ {
+  "kind": "table",
+  "category": "Language",
+  "title": "Latin abbreviations",
+  "headers": [
+   "Short",
+   "Latin",
+   "Meaning"
+  ],
+  "rows": [
+   [
+    "e.g.",
+    "exempli gratia",
+    "for example"
+   ],
+   [
+    "i.e.",
+    "id est",
+    "that is / in other words"
+   ],
+   [
+    "etc.",
+    "et cetera",
+    "and the rest"
+   ],
+   [
+    "vs.",
+    "versus",
+    "against"
+   ],
+   [
+    "a.m. / p.m.",
+    "ante / post meridiem",
+    "before / after midday"
+   ],
+   [
+    "P.S.",
+    "post scriptum",
+    "written afterwards"
+   ],
+   [
+    "N.B.",
+    "nota bene",
+    "note well"
+   ],
+   [
+    "et al.",
+    "et alii",
+    "and others"
+   ]
+  ],
+  "colw": [
+   1,
+   1.6,
+   2
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Language",
+  "title": "Latin phrases in English",
+  "items": [
+   [
+    "Per se",
+    "In itself."
+   ],
+   [
+    "Ad hoc",
+    "For this purpose only."
+   ],
+   [
+    "Status quo",
+    "The existing state of things."
+   ],
+   [
+    "Bona fide",
+    "Genuine; in good faith."
+   ],
+   [
+    "Carpe diem",
+    "Seize the day."
+   ],
+   [
+    "Quid pro quo",
+    "Something for something."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Language",
+  "title": "Commonly confused part 1",
+  "items": [
+   [
+    "Affect / effect",
+    "Affect is usually the verb (to influence); effect is the noun (a result)."
+   ],
+   [
+    "Fewer / less",
+    "Fewer for things you count, less for amounts: fewer cars, less traffic."
+   ],
+   [
+    "Its / it's",
+    "Its = belonging to it; it's = it is."
+   ],
+   [
+    "Then / than",
+    "Then = time; than = comparison."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Language",
+  "title": "Commonly confused part 2",
+  "items": [
+   [
+    "Complement / compliment",
+    "Complement completes; compliment is praise."
+   ],
+   [
+    "Principle / principal",
+    "Principle = a rule; principal = main, or a head teacher."
+   ],
+   [
+    "Literally",
+    "Means actually, not \"very\"."
+   ],
+   [
+    "Decimate",
+    "Originally: kill one in every ten."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Language",
+  "title": "Figures of speech",
+  "items": [
+   [
+    "Irony",
+    "The opposite of what you'd expect."
+   ],
+   [
+    "Paradox",
+    "A statement that seems to contradict itself but may be true."
+   ],
+   [
+    "Oxymoron",
+    "A contradictory pair: \"deafening silence\"."
+   ],
+   [
+    "Metaphor vs simile",
+    "A metaphor says one thing is another; a simile uses \"like\" or \"as\"."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Language",
+  "title": "Word play",
+  "items": [
+   [
+    "Palindrome",
+    "Reads the same backwards: \"racecar\", \"level\"."
+   ],
+   [
+    "Anagram",
+    "Rearranged letters: listen → silent."
+   ],
+   [
+    "Acronym",
+    "Said as a word: NATO, laser."
+   ],
+   [
+    "Initialism",
+    "Said letter by letter: BBC (British Broadcasting Corporation)."
+   ],
+   [
+    "Why English looks like German",
+    "English is Germanic (Haus/house, Wasser/water) with heavy French and Latin borrowing after 1066."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Everyday",
+  "title": "Days in each month",
+  "draw": "knuckles"
+ },
+ {
+  "kind": "list",
+  "category": "Everyday",
+  "title": "The year's turning points",
+  "items": [
+   [
+    "Spring equinox  ~20 March",
+    "Day and night roughly equal."
+   ],
+   [
+    "Summer solstice  ~21 June",
+    "Longest day in the Northern Hemisphere."
+   ],
+   [
+    "Autumn equinox  ~22 September",
+    "Day and night equal again."
+   ],
+   [
+    "Winter solstice  ~21 December",
+    "Shortest day."
+   ],
+   [
+    "Clocks change",
+    "\"Spring forward, fall back\": last Sunday of March and of October in the EU."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Everyday",
+  "title": "Calendar facts",
+  "items": [
+   [
+    "Gregorian calendar",
+    "The one we use, introduced in 1582."
+   ],
+   [
+    "Decade, century, millennium",
+    "10, 100 and 1,000 years."
+   ],
+   [
+    "Anniversaries",
+    "25 silver · 40 ruby · 50 gold · 60 diamond."
+   ],
+   [
+    "Weekdays",
+    "Named after the Sun, Moon and Norse and Roman gods (Saturday = Saturn)."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Everyday",
+  "title": "Football and the Olympics",
+  "items": [
+   [
+    "Football",
+    "11 a side, 90 minutes. World Cup every 4 years: Brazil 5 wins, Germany 4, England 1 (1966)."
+   ],
+   [
+    "Olympics",
+    "Summer and Winter Games every 4 years, 2 years apart. Revived in Athens, 1896."
+   ],
+   [
+    "The five rings",
+    "Represent the five inhabited continents joined together."
+   ],
+   [
+    "Marathon",
+    "42.195 km (26.2 miles), after the legend of a messenger running from Marathon to Athens."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Everyday",
+  "title": "Rugby, tennis, golf, chess",
+  "items": [
+   [
+    "Rugby",
+    "Union 15 a side, league 13. A try is 5 points in union. Six Nations: England, Scotland, Wales, Ireland, France, Italy."
+   ],
+   [
+    "Tennis Grand Slams",
+    "Australian Open, French Open (clay), Wimbledon (grass), US Open. Scoring: love, 15, 30, 40, game."
+   ],
+   [
+    "Golf",
+    "Born in Scotland; St Andrews is the \"home of golf\". Birdie = 1 under par, eagle = 2 under."
+   ],
+   [
+    "Chess",
+    "64 squares. Set the board with a light square at bottom right: \"light on the right\"."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Everyday",
+  "title": "Food basics",
+  "items": [
+   [
+    "Five tastes",
+    "Sweet, salty, sour, bitter, umami (savoury)."
+   ],
+   [
+    "Macronutrients",
+    "Carbohydrates, protein and fat. Calories measure energy."
+   ],
+   [
+    "Safe cooking temperatures",
+    "Chicken 74 °C inside; minced meat 71 °C."
+   ],
+   [
+    "Kitchen habits",
+    "Salt your pasta water, rest meat after cooking, keep knives sharp (dull ones slip more)."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Everyday",
+  "title": "Where food comes from",
+  "items": [
+   [
+    "Potatoes and tomatoes",
+    "From the Americas, brought to Europe in the 1500s."
+   ],
+   [
+    "Coffee",
+    "From Ethiopia."
+   ],
+   [
+    "Tea",
+    "From China."
+   ],
+   [
+    "Hamburger",
+    "Named after Hamburg."
+   ],
+   [
+    "Frankfurter",
+    "Named after Frankfurt."
+   ],
+   [
+    "Chocolate",
+    "From cacao, first used by the Olmecs and Maya in Mexico."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Technology",
+  "title": "Bits, bytes and binary",
+  "draw": "binary"
+ },
+ {
+  "kind": "list",
+  "category": "Technology",
+  "title": "Inside a computer",
+  "items": [
+   [
+    "CPU (central processing unit)",
+    "The brain: carries out instructions, billions per second."
+   ],
+   [
+    "RAM (random-access memory)",
+    "Short-term working memory, wiped when the power goes off."
+   ],
+   [
+    "Storage (SSD, solid-state drive)",
+    "Keeps your files when the power is off."
+   ],
+   [
+    "GPU (graphics processing unit)",
+    "Thousands of small cores: graphics, and now most AI training."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Technology",
+  "title": "How the internet works",
+  "items": [
+   [
+    "Internet vs Web",
+    "The internet is the network of connected computers (from ARPANET, 1969); the Web is the pages and links running on it (1989)."
+   ],
+   [
+    "IP (Internet Protocol) address",
+    "A number that identifies a device online."
+   ],
+   [
+    "DNS (Domain Name System)",
+    "The internet's phone book: turns google.com into an IP address."
+   ],
+   [
+    "HTTPS",
+    "Hypertext Transfer Protocol Secure. The padlock means the connection is encrypted, not that the site is trustworthy."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Technology",
+  "title": "Big tech ideas",
+  "items": [
+   [
+    "Moore's law",
+    "Transistors on a chip roughly doubled every two years for decades."
+   ],
+   [
+    "The cloud",
+    "Renting someone else's computers over the internet (AWS, Azure, Google Cloud)."
+   ],
+   [
+    "AI (artificial intelligence)",
+    "Machine learning finds patterns in data; large language models are trained on huge amounts of text to predict likely next words."
+   ],
+   [
+    "Open source",
+    "Software whose code anyone can read and reuse: Linux, Android, Python."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Technology",
+  "title": "Staying safe online",
+  "items": [
+   [
+    "Passwords",
+    "A password manager, a unique password per site."
+   ],
+   [
+    "2FA (two-factor authentication)",
+    "Turn it on everywhere that matters."
+   ],
+   [
+    "Updates",
+    "Install them promptly: they patch security holes."
+   ],
+   [
+    "Scams",
+    "Treat urgent messages asking for codes or payments as scams until proven otherwise."
+   ],
+   [
+    "3-2-1 backups",
+    "3 copies, on 2 types of media, 1 off-site."
+   ]
+  ]
+ },
+ {
+  "kind": "custom",
+  "category": "Elements",
+  "title": "The periodic table",
+  "sub": "118 elements, ordered by atomic number (number of protons). Mendeleev, 1869.",
+  "draw": "overview"
+ },
+ {
+  "kind": "list",
+  "category": "Elements",
+  "title": "How to read the table",
+  "items": [
+   [
+    "Rows = periods (1–7)",
+    "Each new row adds an electron shell."
+   ],
+   [
+    "Columns = groups (1–18)",
+    "Elements in a column behave alike."
+   ],
+   [
+    "Metals vs non-metals",
+    "Metals on the left and middle; non-metals on the right; metalloids on the staircase between."
+   ],
+   [
+    "The two loose rows",
+    "Lanthanides (57–71) and actinides (89–103), pulled out so the table fits on a page."
+   ],
+   [
+    "Liquids",
+    "Only mercury and bromine are liquid at room temperature; 11 elements are gases."
+   ]
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Elements",
+  "title": "The families",
+  "items": [
+   [
+    "Group 1: alkali metals",
+    "Soft and violently reactive with water (lithium, sodium, potassium)."
+   ],
+   [
+    "Group 2: alkaline earth metals",
+    "Reactive, but less so (magnesium, calcium)."
+   ],
+   [
+    "Groups 3–12: transition metals",
+    "The everyday metals: iron, copper, gold, silver."
+   ],
+   [
+    "Group 17: halogens",
+    "Very reactive non-metals (fluorine, chlorine)."
+   ],
+   [
+    "Group 18: noble gases",
+    "Barely react at all (helium, neon, argon)."
+   ]
+  ]
+ },
+ {
+  "kind": "table",
+  "category": "Elements",
+  "title": "Odd symbols from Latin",
+  "headers": [
+   "Symbol",
+   "Element",
+   "Latin name"
+  ],
+  "rows": [
+   [
+    "Na",
+    "Sodium",
+    "natrium"
+   ],
+   [
+    "K",
+    "Potassium",
+    "kalium"
+   ],
+   [
+    "Fe",
+    "Iron",
+    "ferrum"
+   ],
+   [
+    "Cu",
+    "Copper",
+    "cuprum"
+   ],
+   [
+    "Ag",
+    "Silver",
+    "argentum"
+   ],
+   [
+    "Sn",
+    "Tin",
+    "stannum"
+   ],
+   [
+    "Au",
+    "Gold",
+    "aurum"
+   ],
+   [
+    "Hg",
+    "Mercury",
+    "hydrargyrum"
+   ],
+   [
+    "Pb",
+    "Lead",
+    "plumbum"
+   ],
+   [
+    "W",
+    "Tungsten",
+    "wolfram (German)"
+   ]
+  ],
+  "colw": [
+   1,
+   2,
+   2
+  ]
+ },
+ {
+  "kind": "list",
+  "category": "Elements",
+  "title": "What things are made of",
+  "items": [
+   [
+    "Your body",
+    "~65% oxygen, 18% carbon, 10% hydrogen, 3% nitrogen by mass."
+   ],
+   [
+    "The universe",
+    "~74% hydrogen and ~24% helium."
+   ],
+   [
+    "Earth's crust",
+    "Mostly oxygen and silicon, then aluminium and iron."
+   ],
+   [
+    "Earth's core",
+    "Mostly iron and nickel."
+   ]
+  ]
+ }
+]
