@@ -1,0 +1,90 @@
+name: Release wallpapers
+
+# Generate every wallpaper and attach them as a zip (plus a 2x2 preview.jxl) to a GitHub release.
+# - Publishing a release builds the default size and attaches it.
+# - Running it by hand lets you pick the tag (created if missing), size and effort;
+#   run it again with another size to add more zips to the same release.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to attach the zip to (created if it doesn't exist)
+        required: true
+      size:
+        description: Output size, WIDTHxHEIGHT
+        default: 2496x1664
+      effort:
+        description: JPEG XL encoder effort (1-9; lower is faster)
+        default: "5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.event.release.tag_name || inputs.tag }}-${{ inputs.size || 'default' }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      SIZE: ${{ inputs.size || '2496x1664' }}
+      EFFORT: ${{ inputs.effort || '5' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check inputs
+        run: |
+          [[ "$SIZE" =~ ^[0-9]{3,5}x[0-9]{3,5}$ ]] || { echo "::error::size must look like 2496x1664"; exit 1; }
+          [[ "$EFFORT" =~ ^[1-9]$ ]] || { echo "::error::effort must be 1-9"; exit 1; }
+
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.release.tag_name || github.ref }}
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: generator-ts/package-lock.json
+
+      - uses: ./.github/actions/setup-cjxl
+
+      - name: Install dependencies
+        working-directory: generator-ts
+        run: npm ci
+
+      - name: Generate wallpapers
+        working-directory: generator-ts
+        run: node src/main.ts --out "$RUNNER_TEMP/wallpapers" --size "$SIZE" --effort "$EFFORT"
+
+      - name: Zip
+        id: zip
+        run: |
+          asset="knowledge-wallpapers-${SIZE}.zip"
+          # JPEG XL is already compressed, so store without recompressing (-0)
+          (cd "$RUNNER_TEMP/wallpapers" && zip -q -r -0 "$RUNNER_TEMP/$asset" .)
+          ls -lh "$RUNNER_TEMP/$asset"
+          echo "asset=$RUNNER_TEMP/$asset" >> "$GITHUB_OUTPUT"
+
+      # 2x2 preview of four wallpapers. Only built at the default size, so extra
+      # manual runs at other sizes don't replace the release's preview.
+      - name: Preview
+        id: preview
+        if: env.SIZE == '2496x1664'
+        working-directory: generator-ts
+        run: |
+          node src/preview.ts --out "$RUNNER_TEMP/preview.jxl" --size "$SIZE"
+          echo "file=$RUNNER_TEMP/preview.jxl" >> "$GITHUB_OUTPUT"
+
+      - name: Create release if needed
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG" --generate-notes
+
+      - name: Upload to release
+        run: gh release upload "$TAG" "${{ steps.zip.outputs.asset }}" ${{ steps.preview.outputs.file }} --clobber
